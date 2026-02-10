@@ -1,0 +1,6 @@
+org\MFAcademy\eCommerce_02.class
+org\MFAcademy\TestUtils\Listeners.class
+org\MFAcademy\eCommerce_01.class
+org\MFAcademy\TestUtils\IOSBaseTest.class
+org\MFAcademy\TestUtils\AndroidBaseTest.class
+org\MFAcademy\TestUtils\ExtendReporterNG.class

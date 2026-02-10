@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+
+    <listeners>
+        <listener class-name="org.MFAcademy.TestUtils.Listeners"/>
+    </listeners>
+
+    <test thread-count="5" name="ecomm_01">
+        <classes>
+            <class name="org.MFAcademy.eCommerce_01"/>
+        </classes>
+    </test>
+
+    <test thread-count="5" name="ecomm_02">
+        <classes>
+            <class name="org.MFAcademy.eCommerce_02"/>
+        </classes>
+    </test>
+
+</suite>
+

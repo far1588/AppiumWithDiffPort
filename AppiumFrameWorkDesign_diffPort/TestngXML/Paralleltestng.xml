@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Appium Parallel Suite" parallel="tests" thread-count="2">
+
+    <test name="Android Emulator 1">
+        <parameter name="appiumPort" value="4723"/>
+        <parameter name="deviceName" value="GeneralStore"/>
+        <parameter name="udid" value="emulator-5554"/>
+        <parameter name="systemPort" value="8200"/>
+
+        <classes>
+           <class name="org.MFAcademy.eCommerce_P01"/>
+        </classes>
+    </test>
+
+    <test name="Android Emulator 2">
+        <parameter name="appiumPort" value="4725"/>
+        <parameter name="deviceName" value="GeneralStore_new"/>
+        <parameter name="udid" value="emulator-5556"/>
+        <parameter name="systemPort" value="8201"/>
+
+        <classes>
+              <class name="org.MFAcademy.eCommerce_P02"/>
+        </classes>
+    </test>
+
+</suite>
+

@@ -1,0 +1,8 @@
+org\MFAcademy\PageObject\IOS\HomePage.class
+org\MFAcademy\Utils\AppiumUtils.class
+org\MFAcademy\Utils\AppiumUtils$1.class
+org\MFAcademy\Utils\AndroidActions.class
+org\MFAcademy\PageObject\Android\ProductCatalogue.class
+org\MFAcademy\PageObject\Android\CartPage.class
+org\MFAcademy\PageObject\Android\FormPage.class
+org\MFAcademy\Utils\IOSActions.class
